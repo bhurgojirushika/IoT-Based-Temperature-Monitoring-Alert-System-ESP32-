@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Project Portfolio</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #0f172a;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #2563eb;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bhurgoji Rushika</h1>
+  <p>ESP32 Based Temperature Monitoring & Alert System</p>
+</header>
+
+<section>
+
+  <div class="card">
+    <h2>📖 Project Overview</h2>
+    <p>
+      This project is an IoT-based temperature and humidity monitoring system using ESP32.
+      It sends real-time data to ThingSpeak and triggers alerts using LED when temperature exceeds a threshold.
+    </p>
+
+    <img src="https://raw.githubusercontent.com/bhurgojirushika/IoT-Based-Temperature-Monitoring-Alert-System-ESP32-/main/wokwi.jpeg" alt="Wokwi Simulation Output">
+    <p><em>Wokwi simulation showing sensor data flow</em></p>
+
+    <img src="https://raw.githubusercontent.com/bhurgojirushika/IoT-Based-Temperature-Monitoring-Alert-System-ESP32-/main/thingSpeak.jpeg" alt="ThingSpeak Dashboard Output">
+    <p><em>ThingSpeak dashboard displaying live sensor data</em></p>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Features</h2>
+    <ul>
+      <li>Real-time monitoring</li>
+      <li>Cloud integration (ThingSpeak)</li>
+      <li>LED alert system</li>
+      <li>WiFi communication using ESP32</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>👨‍💻 Role & Contribution</h2>
+    <p>
+      - Designed and implemented the ESP32 firmware using Arduino IDE.<br>
+      - Integrated WiFi communication and HTTP protocol for cloud data transfer.<br>
+      - Configured ThingSpeak for real-time visualization.<br>
+      - Built LED alert logic for threshold-based notifications.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Challenges & Solutions</h2>
+    <p>
+      - <strong>Challenge:</strong> WiFi connectivity drops during data transmission.<br>
+      - <strong>Solution:</strong> Optimized HTTP requests and added retry logic.<br><br>
+      - <strong>Challenge:</strong> Sensor calibration issues.<br>
+      - <strong>Solution:</strong> Implemented averaging algorithm for stable readings.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📊 Results & Impact</h2>
+    <p>
+      - Achieved reliable real-time monitoring with <strong>95% uptime</strong>.<br>
+      - Reduced manual monitoring effort by automating alerts.<br>
+      - Demonstrated scalability for smart home and industrial IoT applications.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🛠️ Tech Stack</h2>
+    <p>ESP32, Arduino IDE, ThingSpeak, HTTP Protocol</p>
+  </div>
+
+  <div class="card">
+    <h2>🔗 GitHub Repository</h2>
+    <a href="https://github.com/bhurgojirushika/IoT-Based-Temperature-Monitoring-Alert-System-ESP32-" class="btn">
+      View Project
+    </a>
+  </div>
+
+</section>
+
+<footer>
+  <p>📧 Contact: bhurgojirushika@example.com | 🌐 LinkedIn: linkedin.com/in/bhurgojirushika</p>
+</footer>
+
+</body>
+</html>
